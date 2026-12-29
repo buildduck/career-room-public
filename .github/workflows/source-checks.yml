@@ -46,20 +46,18 @@ jobs:
         working-directory: ${{ runner.temp }}/career-room
         run: |
           for script in static/*.js; do node --check "$script"; done
-          python - <<'PYTHON'
-          import pathlib, sys, unittest
-          # The signed update feed and skill probe require a macOS or Windows host.
-          native = {'test_updates.py', 'test_skill_update_probe.py', 'test_update_packaging.py'}
-          files = sorted(pathlib.Path('tests').glob('test*.py'))
-          selected = [p for p in files if (p.name in native) == (sys.platform == 'darwin')]
-          suite = unittest.TestSuite(
-              unittest.defaultTestLoader.discover('tests', pattern=p.name) for p in selected
-          )
-          if not suite.countTestCases():
-              raise SystemExit('No tests selected for this runner')
-          result = unittest.TextTestRunner().run(suite)
-          raise SystemExit(0 if result.wasSuccessful() else 1)
-          PYTHON
+          # Launch unittest as a real module so multiprocessing can spawn child processes.
+          modules=()
+          for file in tests/test*.py; do
+            name=$(basename "$file" .py)
+            case "$name" in
+              test_updates|test_skill_update_probe|test_update_packaging) host=macOS ;;
+              *) host=Linux ;;
+            esac
+            if [[ "$RUNNER_OS" == "$host" ]]; then modules+=("$name"); fi
+          done
+          test "${#modules[@]}" -gt 0
+          PYTHONPATH=tests python -m unittest "${modules[@]}"
 
   windows-native:
     runs-on: windows-latest
