@@ -6,7 +6,7 @@
   "spdx_license": "Apache-2.0",
   "files": {
     ".gitattributes": "2412d3b4cde12c2ec2818baab3f0996716688c869813b36c3e5eab8076685342",
-    ".github/workflows/source-checks.yml": "e049c0ce22f93ece4d40902c9d372e87a77edeec412adae76b7dd0640b11af1b",
+    ".github/workflows/source-checks.yml": "233e60c2086f370a3e8e550d6c080e5a9e3aae7e4a950980b391998fc8edbb99",
     ".gitignore": "0deadf615bf8bb75e1319b57bab7f4e3c35f4ae310e6fd962952d168450bf9d4",
     "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
     "NOTICE": "a3b1abc756da5168406000db0f4232b50e8df0a7b3d6ef555f017783247c582a",
@@ -26,7 +26,7 @@
     "codex_history.py": "db3608b30f0c8ac98709d0e81b0be295f59d04962e129d2dca2f0dcc27ea0a3b",
     "demo.py": "a58edef8c8216032960373eb4c96eca473a12651509e6d5da64a085e958390d6",
     "docs/DEMO.md": "750baa86e8aba57bd1dac431b22e387db41edce1dd03591a57a7a59dc66bc2b4",
-    "docs/DEVELOPMENT.md": "c49cdca932e7bdabbe5b45e5b3a88f4be43d036665ea231e2e9c53aa0765be1c",
+    "docs/DEVELOPMENT.md": "203b99bc2ab1bbd8cdf70ca5573c011661da42b1478bab7b38eb53d4560057ef",
     "docs/LICENSING.md": "bcfe4d4b7e2e75f334152b85b899eba2becce5cef8f3a3a5855f31abe34faee0",
     "docs/PUBLICATION.md": "6f7398645fdc02dbbd718049ea4ad64db5b2454c9e99bd3d5a34dbce2a26d7c3",
     "docs/images/capture-manifest.json": "6da7a5276545a5f9068b223aaef45754e34d0b8f0050b7847202c46b6f28aa01",

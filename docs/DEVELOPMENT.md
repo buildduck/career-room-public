@@ -119,7 +119,13 @@ CAREER_JOURNEY_BROWSER=1 python3 -m unittest discover -s tests -p 'test_career_j
 
 브라우저 검사를 제외한 결과는 실제 브라우저 검증으로 보고하지 않습니다. 합성 데모·CI 통과도 실제 Windows PC의 설치·로그인·신뢰·클립보드 검증과 구분합니다.
 
-GitHub의 [소스 검사](../.github/workflows/source-checks.yml)는 Linux에서 공개 파일을 다시 추출한 뒤 JavaScript 문법과 Python 테스트를 확인합니다. 설치 파일이나 업데이트를 게시하지 않습니다. Windows·macOS의 실제 실행 파일은 별도 환경에서 확인해야 합니다.
+GitHub의 [소스 검사](../.github/workflows/source-checks.yml)는 각 환경에서 공개 파일을 다시 추출하고 JavaScript 문법을 확인합니다. 서명된 업데이트와 스킬 검증에는 macOS 또는 Windows가 필요합니다. Linux에서 위 전체 명령을 직접 실행하면 운영체제를 확인하는 일부 테스트가 실패합니다.
+
+- macOS에서 `test_updates.py`, `test_skill_update_probe.py`, `test_update_packaging.py`를 실행합니다. macOS의 `ditto`로 앱 루트 구조도 확인합니다.
+- 나머지 모듈은 Linux에서 검사합니다.
+- Windows에서는 다른 환경에서 건너뛴 파일 선택기 컴파일과 복구 명령 실행을 확인합니다.
+
+이 검사는 설치 파일이나 업데이트를 게시하지 않습니다. Windows·macOS의 실제 실행 파일은 별도 환경에서 확인해야 합니다.
 
 ## 배포 파일 만들기
 
