@@ -1,0 +1,35 @@
+/* Task help reuses the current CareerRoom palette; onboarding remains intact. */
+.onboarding-panel[data-screen=guide]{max-width:1000px;padding:28px;min-height:0}
+.onboarding-panel[data-screen=guide] h1{font-size:28px;line-height:1.4}
+.onboarding-panel[data-screen=guide]>.onboarding-lead{margin-bottom:26px}
+.tutorial-guide-tasks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
+.tutorial-guide-task{min-width:0;padding:22px 0;border-top:1px solid var(--line)}
+.tutorial-guide-task h2{font-size:17px;line-height:1.5;margin:0 0 8px}
+.tutorial-guide-task>p{margin:0 0 14px;color:var(--muted);font-size:14px;line-height:1.8;overflow-wrap:anywhere}
+.tutorial-guide-task .button{font-size:13px;min-height:42px}
+.tutorial-guide-task>.text-link{display:inline-flex;align-items:center;min-height:42px}
+.tutorial-guide-task[data-task=skill]{grid-column:1/-1}
+.tutorial-guide-details>summary{cursor:pointer;color:var(--blue-ink);min-height:40px;padding:8px 0;font-size:14px}
+.tutorial-guide-details :is(p,li){font-size:13px;line-height:1.8;overflow-wrap:anywhere}
+.tutorial-guide-details li+li{margin-top:14px}
+.tutorial-guide-details li p{margin:4px 0;color:var(--muted)}
+.tutorial-guide-details ul{padding-left:20px}
+.tutorial-guide-details .onboarding-code{max-height:300px;overflow:auto}
+.tutorial-guide-setup{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding-top:18px;border-top:1px solid var(--line)}
+.tutorial-guide-setup p{font-size:13px;color:var(--muted);margin:0}
+.tutorial-guide-task :is(a,button,summary):focus-visible,.tutorial-guide-setup button:focus-visible,.onboarding-experience-preview a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.onboarding-experience-preview{padding:18px 0;margin:20px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.onboarding-experience-preview h2{font-size:17px;margin:0 0 8px}
+.onboarding-experience-preview p{margin:0 0 10px}
+.onboarding-experience-preview ul{display:grid;gap:8px;padding-left:20px;margin:14px 0}
+.onboarding-experience-preview a{overflow-wrap:anywhere}
+.tutorial-import-file{min-width:0;padding-bottom:8px}
+.tutorial-import-file+.tutorial-import-file{border-top:1px solid var(--line)}
+.tutorial-import-file>.onboarding-file-row{padding-bottom:4px}
+.tutorial-import-preview-button{margin:0 16px;min-height:40px;text-align:left}
+.tutorial-import-preview-button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.tutorial-import-preview-status{margin:0 16px;color:var(--blue-ink);overflow-wrap:anywhere}
+.tutorial-import-preview{padding:0 16px 8px;min-width:0}
+.tutorial-import-preview-text{max-height:260px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}
+.tutorial-import-summary{margin:0 0 10px;font-size:14px;line-height:1.5;overflow-wrap:anywhere}
+@media(max-width:650px){.onboarding-panel[data-screen=guide]{padding:20px}.onboarding-panel[data-screen=guide] h1{font-size:24px}.tutorial-guide-tasks{grid-template-columns:minmax(0,1fr)}.tutorial-guide-task{padding:18px 0}.tutorial-guide-setup{align-items:flex-start;gap:6px;flex-direction:column}}

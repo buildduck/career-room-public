@@ -1,0 +1,36 @@
+/* Read summaries and focused editors reuse CareerRoom's current palette. */
+.profile-summary,.profile-summary-dialog{font-family:Pretendard,sans-serif;color:var(--ink)}
+.profile-summary{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.profile-summary-card{min-width:0;border:1px solid var(--line);border-radius:var(--radius);padding:24px;background:white}
+.profile-summary-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:20px}
+.profile-summary-heading h3{font-size:18px;line-height:1.5;margin:0}
+.profile-summary-heading .button{font-size:13px;min-height:38px;padding:7px 13px}
+.profile-summary-values,.profile-summary-differences dl,.profile-summary-conflict-values{display:grid;grid-template-columns:minmax(90px,.65fr) minmax(0,1.5fr);gap:12px 18px;margin:0}
+.profile-summary dt,.profile-summary-dialog dt{font-size:13px;color:var(--muted);word-break:keep-all}
+.profile-summary dd,.profile-summary-dialog dd{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;min-width:0}
+.profile-summary-note,.profile-summary-empty{color:var(--muted);font-size:13px;line-height:1.8}
+.profile-summary-note{margin:16px 0 0}
+.profile-summary>.profile-summary-note,.profile-summary>button{grid-column:1/-1;justify-self:start}
+.profile-summary>.profile-summary-note:empty{display:none}
+.profile-summary-differences{margin-top:18px;padding-top:18px;border-top:1px solid var(--line)}
+.profile-summary-differences:empty{display:none}
+.profile-summary-differences dl+dl{margin-top:14px}
+.profile-summary-reader>summary{cursor:pointer;color:var(--blue-ink);padding-block:8px;min-height:40px}
+.profile-summary-reader pre{margin:14px 0 0;max-height:420px;overflow:auto;background:var(--tint);padding:18px;border-radius:var(--radius-sm);font:inherit;line-height:1.9;white-space:pre-wrap;overflow-wrap:anywhere;tab-size:4}
+.profile-summary-dialog{box-sizing:border-box;width:min(720px,calc(100% - 32px));max-height:calc(100dvh - 32px);padding:0;border:1px solid var(--line);border-radius:var(--radius);background:white;box-shadow:0 24px 80px #191e2826}
+.profile-summary-dialog::backdrop{background:#191e2859}
+.profile-summary-form{display:block;padding:28px;min-width:0}
+.profile-summary-form h2{margin:0;font-size:22px;line-height:1.5}
+.profile-summary-fields{display:grid;gap:18px;margin:24px 0}
+.profile-summary-field{display:grid;gap:8px;min-width:0}
+.profile-summary-fields label{font-size:14px;font-weight:600}
+.profile-summary-fields :is(input,textarea,select){box-sizing:border-box;width:100%;min-width:0;font:inherit;font-weight:400;color:var(--ink);background:white;border:1px solid var(--line-strong);border-radius:var(--radius-sm);padding:11px 12px;min-height:44px}
+.profile-summary-fields textarea{resize:vertical;min-height:280px;line-height:1.8;tab-size:4;white-space:pre-wrap}
+.profile-summary-fields :is(input,textarea,select):disabled{background:var(--tint);color:var(--muted)}
+.profile-summary-dialog :is(button,input,textarea,select,summary):focus-visible,.profile-summary :is(button,summary):focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.profile-summary-status{font-size:14px;line-height:1.8;overflow-wrap:anywhere;margin:16px 0;color:var(--blue-ink)}
+.profile-summary-status:empty{display:none}
+.profile-summary-conflict-values{background:var(--tint);padding:16px;border-radius:var(--radius-sm);max-height:260px;overflow:auto}
+.profile-summary-actions{display:flex;justify-content:flex-end;gap:10px;flex-wrap:wrap;padding-top:16px;border-top:1px solid var(--line)}
+@media(max-width:850px){.profile-summary{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.profile-summary-card{padding:18px}.profile-summary-form{padding:20px}.profile-summary-dialog{width:calc(100% - 20px);max-height:calc(100dvh - 20px)}.profile-summary-values,.profile-summary-differences dl,.profile-summary-conflict-values{grid-template-columns:minmax(0,1fr);gap:4px}.profile-summary dd+dt,.profile-summary-dialog dd+dt{margin-top:10px}.profile-summary-actions{justify-content:stretch}.profile-summary-actions .button{flex:1;min-width:100px}.profile-summary-fields textarea{min-height:40dvh}}

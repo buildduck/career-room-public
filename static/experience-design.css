@@ -1,0 +1,71 @@
+/* Approved experience direction: a quiet archive, with the original records intact. */
+.experience-design-heading,.experience-catalog>.section-heading{display:flex;flex-wrap:nowrap;align-items:center;justify-content:space-between;gap:24px;margin:8px 0 24px;min-width:0}
+.experience-design-heading>div,.experience-catalog>.section-heading>div{min-width:0;flex:1}
+.experience-design-heading h2,.experience-catalog>.section-heading h2{font-size:clamp(25px,2.6vw,34px);line-height:1.35;letter-spacing:-.04em;color:#141b27;font-weight:750;word-break:keep-all}
+.experience-design-heading p,.experience-catalog>.section-heading p{margin:10px 0 0;font-size:16px;line-height:1.7;color:#4f5b70;word-break:keep-all}
+.experience-folder-art{display:block;flex:0 0 136px;width:136px;height:104px;background:url('/art/career-archive-v1.webp') center/contain no-repeat}
+.experience-progress{margin:0 0 20px;border-bottom:1px solid var(--line)}
+.experience-progress>summary,.experience-browser-extra>summary{padding:12px 0;min-height:44px;color:var(--muted);font-size:14px;cursor:pointer}
+.experience-progress[data-state="running"]>summary{color:var(--blue-ink)}
+.experience-progress[data-state="error"]>summary{color:var(--danger);font-weight:650}
+.experience-progress .experience-analysis{border:0;background:var(--tint);box-shadow:none;margin:0 0 14px;padding:20px}
+.experience-progress .experience-analysis h2{font-size:18px}
+.experience-browser{display:grid;grid-template-columns:minmax(225px,29%) minmax(0,1fr);gap:16px;align-items:start;min-width:0}
+.experience-browser-sidebar,.experience-browser-detail{min-width:0;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.experience-browser-sidebar{padding:16px 12px}
+.experience-browser-heading{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;padding:0 6px 12px;border-bottom:1px solid var(--line)}
+.experience-browser-heading>.section-heading{margin:0;gap:8px;flex-wrap:wrap}
+.experience-browser-heading h2{font-size:17px}
+.experience-browser-heading .pill{font-size:11px}
+.experience-browser-heading>.link-button{min-height:44px}
+.experience-browser-sidebar .memory-search{display:block;margin:14px 6px;padding:0;border:0;background:none}
+.experience-browser-sidebar .memory-search label{font-size:13px}
+.experience-browser-sidebar .memory-search input{font-size:14px;min-width:0;max-width:100%}
+.experience-browser-sidebar .memory-search .help{font-size:12px;margin:8px 0}
+.experience-browser-choices{display:flex;flex-direction:column;gap:4px;max-height:56vh;overflow-y:auto;overscroll-behavior:contain;padding:4px}
+.experience-browser-choice{display:flex;align-items:flex-start;gap:12px;width:100%;min-height:64px;border:0;border-radius:9px;background:transparent;padding:12px 10px;text-align:left;white-space:normal;color:var(--ink)}
+.experience-browser-choice:hover{background:var(--tint)}
+.experience-browser-choice[aria-current="true"]{background:#eaf0ff;color:var(--blue-ink)}
+.experience-browser-label{min-width:0;display:grid;gap:4px;overflow-wrap:anywhere}
+.experience-browser-label strong{font-size:15px;line-height:1.55;font-weight:650}
+.experience-browser-label strong.experience-browser-excerpt{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.experience-browser-label>span{font-size:12px;color:var(--muted)}
+.experience-folder-icon{display:block;flex:0 0 22px;width:22px;height:17px;margin-top:6px;border:1.6px solid var(--blue);border-radius:2px;position:relative}
+.experience-folder-icon:before{content:'';position:absolute;left:-1.6px;top:-5px;width:10px;height:4px;border:1.6px solid var(--blue);border-bottom:0;border-radius:2px 3px 0 0;background:var(--surface)}
+.experience-browser-detail{overflow:hidden}
+body[data-product="career"] .experience-browser #memories-list{display:block;max-height:72vh;min-height:440px;overflow-y:auto;overscroll-behavior:contain;scroll-padding-top:0}
+body[data-product="career"] .experience-browser #memories-list>.memory-card{margin:0;min-height:72vh;padding:24px 26px;border:0;border-bottom:1px solid var(--line);border-radius:0;box-shadow:none}
+.experience-browser .memory-card>.section-heading{align-items:flex-start;flex-wrap:wrap;gap:10px;margin-bottom:18px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.experience-browser .memory-card h3{font-size:25px;line-height:1.45;letter-spacing:-.03em;color:#141b27}
+.experience-browser .memory-content{font-size:16px;line-height:1.85;max-width:74ch;margin:12px 0 22px;white-space:pre-wrap}
+.experience-browser .memory-evidence{margin:22px 0;padding-top:18px;border-top:1px solid var(--line)}
+.experience-browser .memory-evidence>.help{font-size:16px;font-weight:700;color:var(--ink);margin-bottom:12px}
+.experience-browser .memory-quote{border:0;border-radius:8px;padding:16px 18px;margin:10px 0;background:#f1f5ff;color:#303d58;font-size:15px;line-height:1.85}
+.experience-browser .experience-evidence-source{padding-top:10px;border-top:1px solid var(--line)}
+.experience-browser .experience-evidence-source .help{font-size:14px;color:var(--ink)}
+.experience-browser .memory-card>.button{margin-top:14px}
+.experience-browser .button-row{padding:12px;justify-content:center}
+.experience-browser .inline-error{padding-inline:16px}
+.experience-browser-extra{margin:18px 0;border-top:1px solid var(--line)}
+.experience-browser-extra .recent-memories{padding:14px 0}
+.experience-browser :focus-visible,.experience-progress :focus-visible,.experience-browser-extra :focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+@media(max-width:1050px){
+  .experience-browser{grid-template-columns:minmax(205px,32%) minmax(0,1fr);gap:12px}
+  body[data-product="career"] .experience-browser #memories-list>.memory-card{padding:20px}
+  .experience-browser .memory-card h3{font-size:22px}
+}
+@media(max-width:760px){
+  .experience-design-heading,.experience-catalog>.section-heading{gap:12px;margin:4px 0 18px}
+  .experience-folder-art{flex-basis:80px;width:80px;height:72px}
+  .experience-design-heading p,.experience-catalog>.section-heading p{font-size:14px;margin-top:8px}
+  .experience-browser{grid-template-columns:minmax(0,1fr)}
+  .experience-browser-choices{max-height:200px}
+  .experience-browser-choice{min-height:56px}
+  .experience-browser-sidebar .memory-search #memory-search-help{font-size:12px}
+  body[data-product="career"] .experience-browser #memories-list{min-height:320px;max-height:70vh}
+  body[data-product="career"] .experience-browser #memories-list>.memory-card{min-height:70vh;padding:20px 16px}
+  .experience-browser .memory-card h3{font-size:22px}
+  .experience-browser .memory-content{font-size:15px}
+  .experience-browser .memory-quote{padding:14px;font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){.experience-browser *{scroll-behavior:auto;transition:none}}

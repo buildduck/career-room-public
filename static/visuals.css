@@ -1,0 +1,97 @@
+/* CareerRoom illustrations support orientation; all information stays in HTML.
+   Static local WebP assets, no animation loop or graph interaction changes. */
+.visual-eyebrow {
+  margin: 0 0 10px;
+  color: var(--blue-ink);
+  font-size: 12px;
+  font-weight: 650;
+  letter-spacing: .015em;
+  line-height: 1.6;
+}
+
+.career-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(200px, 31%);
+  gap: 16px 24px;
+  min-height: 234px;
+  padding: 28px 34px;
+  margin-bottom: 24px;
+  border: 1px solid #e5eaf5;
+  border-radius: 20px;
+  background: #f3f6fd;
+  overflow: hidden;
+}
+.career-hero .career-hero-copy { position: relative; z-index: 1; }
+.career-hero h1 { max-width: 25ch; font-size: clamp(26px, 2.2vw, 32px); word-break: keep-all; overflow-wrap: break-word; }
+.career-hero .subtitle { margin-top: 10px; line-height: 1.8; color: #5a6883; word-break: keep-all; overflow-wrap: break-word; }
+.career-hero .home-guide-link { gap: 12px; margin-top: 10px; font-size: 13px; }
+.career-hero-art { display: grid; place-items: center; min-width: 0; }
+.career-hero-art img { display: block; width: 100%; height: auto; max-height: 210px; object-fit: contain; }
+
+.home-start {
+  background: #f6f8ff;
+  border-color: #e1e7f6;
+  border-radius: 18px;
+}
+.home-start-heading { display: grid; grid-template-columns: minmax(0, 1fr) 82px; gap: 8px; align-items: center; }
+.home-start-heading h2 { font-size: 24px; line-height: 1.35; letter-spacing: -.035em; }
+.home-start-heading .visual-eyebrow { font-size: 11px; margin-bottom: 8px; }
+.home-output-art { width: 82px; height: 110px; object-fit: contain; transform: rotate(7deg); }
+.home-start > .home-start-button { box-shadow: 0 4px 10px #325de815; }
+.home-preparation .home-step-number { width: 32px; height: 34px; border-radius: 10px; border: 0; }
+.home-preparation #home-step-files .home-step-number { color: #2449c4; background: #e9efff; }
+.home-preparation #home-step-experiences .home-step-number { color: #216b58; background: #e9f4ee; }
+.home-preparation #home-step-keywords .home-step-number { color: #825c20; background: #fbf0da; }
+.home-preparation > li { grid-template-columns: 34px minmax(0, 1fr) auto; }
+
+.library-visual-heading { display: grid; grid-template-columns: minmax(0, 1fr) 176px; gap: 16px 24px; align-items: center; }
+.library-visual-heading .visual-eyebrow { margin-bottom: 6px; }
+.library-visual-heading .subtitle { word-break: keep-all; overflow-wrap: break-word; }
+.library-connection-art { display: block; width: 176px; height: 118px; object-fit: contain; }
+
+.onboarding-generated-art {
+  height: 206px;
+  margin: 0 0 24px;
+  background: #f3f6fd;
+  border: 1px solid #e7edf8;
+  border-radius: 24px;
+}
+.onboarding-generated-art .onboarding-illustration { display: block; width: min(330px, 92%); height: 100%; object-fit: contain; }
+
+body[data-product="space"] .career-hero { background: var(--tint); }
+
+@media (max-width: 1150px) and (min-width: 701px) {
+  .career-hero { grid-template-columns: minmax(0, 1fr) 200px; padding: 24px; }
+  .home-start-heading { grid-template-columns: minmax(0, 1fr) 98px; }
+  .home-output-art { width: 90px; height: 112px; }
+  .home-start-heading h2 br { display: none; }
+}
+
+@media (max-width: 700px) {
+  .career-hero { grid-template-columns: minmax(0, 1fr) 120px; min-height: 190px; padding: 22px; gap: 12px; }
+  .career-hero h1 { font-size: 27px; }
+  .career-hero .subtitle br { display: none; }
+  .career-hero-art img { width: 145px; max-width: none; }
+  .library-visual-heading { grid-template-columns: minmax(0, 1fr) 106px; gap: 12px; }
+  .library-connection-art { width: 106px; height: 90px; }
+  .library-visual-heading .visual-eyebrow { font-size: 11px; }
+  .library-visual-heading h1 { font-size: 28px; }
+}
+
+@media (max-width: 480px) {
+  .career-hero { grid-template-columns: minmax(0, 1fr); gap: 4px; padding: 22px 22px 16px; }
+  .career-hero .career-hero-copy { grid-row: 2; }
+  .career-hero-art { grid-row: 1; height: 116px; }
+  .career-hero-art img { width: 186px; max-height: 124px; }
+  .career-hero h1 { font-size: 26px; }
+  .career-hero .subtitle { font-size: 13px; }
+  .career-hero .home-guide-link { margin-top: 6px; min-height: 40px; }
+  .home-start-heading { grid-template-columns: minmax(0, 1fr) 84px; }
+  .home-start-heading h2 { font-size: 24px; }
+  .home-preparation > li { grid-template-columns: 34px minmax(0, 1fr); }
+  .home-preparation > li > .button { grid-column: 2; }
+  .library-visual-heading { grid-template-columns: minmax(0, 1fr) 80px; gap: 8px; }
+  .library-connection-art { width: 80px; height: 80px; }
+  .library-visual-heading .subtitle { font-size: 13px; }
+  .onboarding-generated-art { height: 170px; border-radius: 20px; margin-bottom: 22px; }
+}

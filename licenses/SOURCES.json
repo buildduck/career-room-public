@@ -1,0 +1,81 @@
+{
+  "TCL-8.6.txt": {
+    "source": "https://raw.githubusercontent.com/tcltk/tcl/core-8-6-branch/license.terms",
+    "retrieved": "2026-10-12",
+    "sha256": "c0a69a2bfd757361ec7e6143973b103c90409316b49e9c88db26ad6388e79f16"
+  },
+  "TK-8.6.txt": {
+    "source": "https://raw.githubusercontent.com/tcltk/tk/core-8-6-branch/license.terms",
+    "retrieved": "2026-10-12",
+    "sha256": "2cde822b93ca16ae535c954b7dfe658b4ad10df2a193628d1b358f1765e8b198"
+  },
+  "OPENSSL-3.txt": {
+    "source": "https://raw.githubusercontent.com/openssl/openssl/openssl-3.5/LICENSE.txt",
+    "retrieved": "2026-10-12",
+    "sha256": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a"
+  },
+  "LIBFFI.txt": {
+    "source": "https://raw.githubusercontent.com/libffi/libffi/master/LICENSE",
+    "retrieved": "2026-10-12",
+    "sha256": "17b64dc60f3b6897a60f971e288b973f655c2edcdf08b25f3c3dd5549857881c"
+  },
+  "ZLIB.txt": {
+    "source": "https://raw.githubusercontent.com/madler/zlib/master/LICENSE",
+    "retrieved": "2026-10-12",
+    "sha256": "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2"
+  },
+  "BZIP2.txt": {
+    "source": "https://sourceware.org/pub/bzip2/bzip2-1.0.8.tar.gz",
+    "retrieved": "2026-10-12",
+    "sha256": "c6dbbf828498be844a89eaa3b84adbab3199e342eb5cb2ed2f0d4ba7ec0f38a3"
+  },
+  "EXPAT.txt": {
+    "source": "https://raw.githubusercontent.com/libexpat/libexpat/master/expat/COPYING",
+    "retrieved": "2026-10-12",
+    "sha256": "31b15de82aa19a845156169a17a5488bf597e561b2c318d159ed583139b25e87"
+  },
+  "SQLITE.txt": {
+    "source": "https://raw.githubusercontent.com/sqlite/sqlite/master/LICENSE.md",
+    "retrieved": "2026-10-12",
+    "sha256": "c9053892d578840a196d588ff68baa9bc0f5240eb215fb9cf91cd6b0b3209305"
+  },
+  "ZSTD.txt": {
+    "source": "https://raw.githubusercontent.com/facebook/zstd/v1.5.7/LICENSE",
+    "retrieved": "2026-10-12",
+    "sha256": "7055266497633c9025b777c78eb7235af13922117480ed5c674677adc381c9d8"
+  },
+  "CPYTHON-3.14-NOTICES.txt": {
+    "source": "https://raw.githubusercontent.com/python/cpython/v3.14.8/Doc/license.rst",
+    "retrieved": "2026-10-12",
+    "sha256": "cd6f471c0bfdb099efefc25ddff9b3df8bf62e10428987f1f05e6f2f9e35d563"
+  },
+  "TAILWIND-CSS.txt": {
+    "source": "https://registry.npmjs.org/tailwindcss/-/tailwindcss-4.3.3.tgz",
+    "retrieved": "2026-10-14",
+    "sha256": "60e0b68c0f35c078eef3a5d29419d0b03ff84ec1df9c3f9d6e39a519a5ae7985"
+  },
+  "CRYPTOGRAPHY.txt": {
+    "source": "https://github.com/pyca/cryptography/tree/48.0.0",
+    "retrieved": "2026-10-17",
+    "version": "48.0.0",
+    "origin": "Installed cryptography distribution dist-info/licenses; exact license bytes with source headings",
+    "components": [
+      {
+        "file": "LICENSE",
+        "source": "https://github.com/pyca/cryptography/blob/48.0.0/LICENSE",
+        "sha256": "3e0c7c091a948b82533ba98fd7cbb40432d6f1a9acbf85f5922d2f99a93ae6bb"
+      },
+      {
+        "file": "LICENSE.APACHE",
+        "source": "https://github.com/pyca/cryptography/blob/48.0.0/LICENSE.APACHE",
+        "sha256": "aac73b3148f6d1d7111dbca32099f68d26c644c6813ae1e4f05f6579aa2663fe"
+      },
+      {
+        "file": "LICENSE.BSD",
+        "source": "https://github.com/pyca/cryptography/blob/48.0.0/LICENSE.BSD",
+        "sha256": "602c4c7482de6479dd2e9793cda275e5e63d773dacd1eca689232ab7008fb4fb"
+      }
+    ],
+    "sha256": "9f6738f76e6bc0dbb9702db7e2d7a0056812d435de690e815956403f21e502bf"
+  }
+}

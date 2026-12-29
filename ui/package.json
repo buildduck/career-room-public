@@ -1,0 +1,13 @@
+{
+  "name": "careerroom-experience-map-styles",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Build-only Tailwind CSS for CareerRoom's scoped experience map. Run npm ci && npm run build in ui/. The checked-in static CSS needs no Node.js or network at runtime.",
+  "scripts": {
+    "build": "tailwindcss -i ./experience-map.css -o ../static/experience-map.css --minify"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "4.3.3",
+    "tailwindcss": "4.3.3"
+  }
+}

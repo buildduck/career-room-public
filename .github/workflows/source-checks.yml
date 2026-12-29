@@ -1,0 +1,45 @@
+name: Source checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install update verification dependency
+        run: python -m pip install cryptography==48.0.0
+      - name: Verify the source export
+        run: python packaging/export_public_source.py --output "$RUNNER_TEMP/career-room"
+      - name: Compare tracked files with the public allowlist
+        run: |
+          python - <<'PYTHON'
+          import json, os, pathlib, subprocess
+          manifest = 'PUBLIC_SOURCE_MANIFEST.json'
+          output = pathlib.Path(os.environ['RUNNER_TEMP']) / 'career-room'
+          expected = set(json.loads((output / manifest).read_text())['files']) | {manifest}
+          tracked = set(subprocess.check_output(['git', 'ls-files', '-z']).decode().rstrip('\0').split('\0'))
+          if tracked != expected:
+              raise SystemExit('Tracked paths differ from the public source allowlist')
+          PYTHON
+      - name: Check the exported source
+        working-directory: ${{ runner.temp }}/career-room
+        run: |
+          for script in static/*.js; do node --check "$script"; done
+          python -m unittest discover -s tests

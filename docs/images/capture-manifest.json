@@ -1,0 +1,51 @@
+{
+  "version": "0.13.0-development",
+  "screenshots": {
+    "career-home.png": {
+      "version": "0.13.0-development",
+      "kind": "actual-ui",
+      "synthetic": true,
+      "route": "#home",
+      "captured_at": "2026-11-05T06:34:55.597459+00:00",
+      "sha256": "bf67bddcb945c98f92e2501a6ba0e9488e56f184f3aa8fc7475f9dac2b8262f5",
+      "note": "Actual Chrome on isolated synthetic data. No real user documents or actual AI generation."
+    },
+    "profile-import.png": {
+      "version": "0.13.0-development",
+      "kind": "actual-ui",
+      "synthetic": true,
+      "route": "#profile?tab=files",
+      "captured_at": "2026-12-29T15:05:17.070455Z",
+      "sha256": "cad95e9c0bbf9008092cf003e2610dcbf563c21c5f4c842cdd2f2c0d2a2085fe",
+      "note": "Chrome, demo.py --scenario materials. Temporary fictional documents, no AI generation or personal input."
+    },
+    "career-answers.png": {
+      "version": "0.13.0-development",
+      "kind": "actual-ui",
+      "synthetic": true,
+      "route": "#applications?application=<synthetic-id>&question=1",
+      "captured_at": "2026-11-05T06:17:38.485888+00:00",
+      "sha256": "1737cb8504012a425f7bb3b09694563d23b775b55efce1a0128d3bf28f637ded",
+      "note": "Actual Chrome on isolated synthetic data. No real user documents or actual AI generation."
+    },
+    "experience-map.png": {
+      "version": "0.13.0-development",
+      "kind": "actual-ui",
+      "synthetic": true,
+      "route": "#profile?tab=keywords&view=map",
+      "captured_at": "2026-11-05T06:35:19.543900+00:00",
+      "sha256": "dbe37309fc3d232806128dadb1d9a3eb3c148fbc6454c760c11415f379e85fcb",
+      "note": "Actual Chrome on isolated synthetic data. No real user documents or actual AI generation."
+    },
+    "updates.png": {
+      "version": "0.12.2",
+      "kind": "actual-ui",
+      "synthetic": true,
+      "route": "#settings",
+      "captured_at": "2026-10-17T05:07:32.673Z",
+      "sha256": "1a7fd475919633e5ab22052a55bbab3f35f5dbbab55dbb62b1a6b7e95d8b95e6",
+      "note": "Actual frozen Mac 0.12.2 candidate with synthetic local database only. Production public pins prepared, official repository private and unpublished. No AI or real user data."
+    }
+  },
+  "note": "Actual local UI with synthetic fixtures only. Each screenshot records its actual capture version. No real personal documents or actual AI execution."
+}

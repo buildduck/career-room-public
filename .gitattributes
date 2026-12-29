@@ -1,0 +1,2 @@
+# Preserve the exact reviewed upstream license bytes on every operating system.
+licenses/** -text

@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light"><title>CareerRoom</title>
+  <script src="/experience-guidance.js?v=20261119-1" defer></script>
+  <link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/workspace.css"><link rel="stylesheet" href="/experience-map.css"><link rel="stylesheet" href="/career-keywords.css?v=20261119-3"><link rel="stylesheet" href="/experience-catalog.css?v=20261119-2"><link rel="stylesheet" href="/visuals.css"><link rel="stylesheet" href="/design-system.css?v=20261119-2"><link rel="stylesheet" href="/applications-design.css?v=20261104-1"><link rel="stylesheet" href="/experience-design.css?v=20261104-1"><link rel="stylesheet" href="/library-design.css?v=20261119-5"><link rel="stylesheet" href="/profile-summary.css?v=20261105-2"><link rel="stylesheet" href="/tutorial-guide.css?v=20261119-1"><script src="/tutorial.js?v=20261119-1" defer></script><script src="/applications.js?v=20261119-2" defer></script><script src="/experience-map.js?v=20261119-6" defer></script><script src="/career-keywords.js?v=20261119-3" defer></script><script src="/career-discovery.js?v=20261119-3" defer></script><script src="/career-experiences.js?v=20261119-1" defer></script><script src="/experience-catalog.js?v=20261119-5" defer></script><script src="/updates.js" defer></script><script src="/profile-summary.js?v=20261105-2" defer></script><script src="/app.js?v=20261119-6" defer></script>
+<link rel="stylesheet" href="/career-pages.css?v=20261119-1"></head>
+<body data-product="career"><a class="skip-link" href="#main-content">본문으로 바로 가기</a>
+  <aside class="sidebar">
+    <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true"><i></i><i></i></span><span id="brand-name">CareerRoom</span></a>
+    <button id="nav-toggle" class="button secondary" type="button" aria-expanded="false" aria-controls="main-nav">메뉴</button>
+    <nav id="main-nav" aria-label="주 메뉴">
+      <a href="#home" data-view="home"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>홈</a>
+      <a href="#profile" data-view="profile"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7V5h7l2 2h9v13H3z"/></svg><span data-career-label="내 자료" data-space-label="기본 정보·자료">내 자료</span></a>
+      <a href="#memory" data-view="memory" data-space-only hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l3 3v15H6z"/><path d="M9 10h6M9 14h6M9 18h4"/></svg><span data-career-label="내 경험·근거" data-space-label="나의 기억">내 경험·근거</span></a>
+      <a href="#assistant" data-view="assistant" data-space-only hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>대화 보관함</a>
+      <p class="nav-label" data-space-only hidden>커리어룸</p>
+
+      <a href="#applications" data-view="applications"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l3 3v15H6z"/><path d="M9 12h6M9 16h6"/></svg>지원서<span id="draft-count" class="nav-count">0</span></a>
+
+      <a href="#jobs" data-view="jobs"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>공고 찾기<span id="jobs-count" class="nav-count">0</span></a>
+    </nav>
+    <div class="sidebar-bottom">
+      <a href="#tutorial" data-view="tutorial"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6l2 2 2-2h6v16h-6l-2 2-2-2H4zM12 6v16"/></svg>사용 안내</a>
+      <a href="#settings" data-view="settings"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>설정</a>
+      <a href="#settings" class="connection"><span id="connection-dot" class="dot"></span><span id="connection-label">연결 상태 확인 중</span></a>
+    </div>
+  </aside>
+  <main id="main-content" tabindex="-1">
+    <header class="topbar"><span class="crumbs"><span id="crumb-brand">CareerRoom</span> <span class="muted">/</span> <span id="breadcrumb">홈</span></span><span class="native-header">작성과 면접 준비는 내 Codex에서</span><span class="local-badge">이 컴퓨터에 보관</span></header>
+    <div id="demo-notice" class="demo-notice" role="note" hidden>가상 데모 · 인물·기업·지원서·면접·평가는 미리 작성한 샘플입니다. 샘플 폴더 가져오기·정정·복사는 임시 저장소에서 실제 동작합니다. 개인 파일·Codex 연결·AI 생성은 실행하지 않습니다.</div>
+    <div id="queue-banner" class="queue-banner" role="status" hidden></div><div id="errors" aria-live="polite"></div><div id="notice" class="notice" role="status" hidden></div>
+    <aside id="tutorial-return" class="tutorial-return" aria-label="처음 사용 안내 이어가기" hidden></aside>
+    <section id="view-home" class="view">
+      <div class="page-heading home-heading career-page-heading">
+        <h1 id="home-title">홈</h1>
+        <a class="text-link home-guide-link" href="#tutorial">처음 사용 안내</a>
+      </div>
+      <div class="home-workflow">
+        <section class="home-start" aria-labelledby="home-start-title">
+          <div class="home-start-heading"><div><h2 id="home-start-title">새 지원서 작성</h2></div><img class="home-output-art" src="/art/home-career-document.webp" alt="" aria-hidden="true" width="90" height="120" loading="lazy" decoding="async"></div>
+          <p class="home-start-description">공고 링크와 문항을 준비하세요.</p>
+          <button id="workspace-open" type="button" class="button home-start-button">Codex에서 시작하기</button>
+          <p id="home-workspace-status" class="help" role="status">프로젝트 준비 상태 확인 중</p>
+          <div id="workspace-open-result" class="workspace-result" role="status" aria-live="polite" hidden></div>
+          <details class="home-start-help"><summary>작성 요청 예시</summary><p><code>$career-room</code><br>내 자료를 바탕으로 이 지원서를 써 줘.</p></details>
+
+          <section id="tutorial-entry" class="tutorial-entry" aria-label="처음 사용 빠른 시작" hidden></section>
+        </section>
+        <section id="home-results" class="home-results" aria-labelledby="home-results-title">
+          <div class="section-heading career-section-heading">
+            <h2 id="home-results-title">최근 지원서 <span id="home-results-count" class="home-step-status">0</span></h2>
+            <a class="text-link" href="#applications">전체 보기</a>
+          </div>
+          <div id="home-result-errors" hidden></div><div id="home-results-list"></div>
+        </section>
+        <section id="home-materials" class="home-materials" aria-labelledby="home-materials-title">
+          <div class="section-heading"><h2 id="home-materials-title">자료 준비</h2><a id="home-add-materials" class="text-link" href="#tutorial">＋ 자료 추가</a></div>
+
+
+          <p id="home-materials-summary" class="sr-only" role="status">저장한 자료를 확인하고 있어요.</p>
+          <p id="home-materials-note" class="home-materials-note" hidden></p><a id="home-library-link" class="text-link" href="#profile">자료 살펴보기</a>
+
+      <section id="home-next" class="home-next" aria-labelledby="home-next-title" aria-busy="true">
+        <div class="home-next-copy"><p id="home-next-label" class="home-next-label">자료 준비 확인 중</p><h2 id="home-next-title">저장한 자료와 정리 상태를 확인하고 있어요.</h2><p id="home-next-description">잠시 후 지금 필요한 작업을 안내할게요.</p></div>
+        <div class="home-next-actions"><button id="home-next-action" class="button" type="button" disabled>확인 중</button><a id="home-next-detail" class="text-link" href="#profile?tab=experiences" hidden>진행 상세 보기</a></div>
+      </section>
+          <details id="home-experience-details" class="home-experience-details"><summary>준비 상세</summary><ol class="home-preparation" aria-label="처음 준비하고 필요할 때 보완하는 순서">
+            <li id="home-step-files"><span class="home-step-number" aria-hidden="true">1</span><div class="home-step-copy"><h3>모아 둔 자료 <span id="home-files-status" class="home-step-status">확인 중</span></h3><p id="home-files-note">이력서·자소서·프로젝트 기록</p></div><a class="button secondary" href="#profile?tab=files">원문 자료 보기</a></li>
+            <li id="home-step-experiences"><span class="home-step-number" aria-hidden="true">2</span><div class="home-step-copy"><h3>경험 정리 <span id="home-experiences-status" class="home-step-status">확인 중</span></h3><p id="home-experiences-note">자료에서 맡은 일과 성과를 찾고 원문과 연결해요.</p></div><button id="home-organize" class="button secondary" type="button">경험 정리하기</button></li>
+            <li id="home-step-keywords"><span class="home-step-number" aria-hidden="true">3</span><div class="home-step-copy"><h3>경험 <span id="home-keywords-status" class="home-step-status">확인 중</span></h3><p id="home-keywords-note">경험 제목과 근거를 보고 중요도를 정해요. 나중에 해도 괜찮아요.</p></div><a id="home-keywords" class="button secondary" href="#profile?tab=keywords">경험 고르기</a></li>
+          </ol><div id="home-experience-guidance"></div></details>
+        </section>
+      </div>
+      <section id="start-panel" class="start-panel" data-space-only hidden aria-labelledby="start-title"><div class="start-head"><h2 id="start-title">지원 준비 상태</h2><span id="start-progress" class="pill">확인 중</span></div><p id="codex-check" class="codex-check" role="status"></p><ol class="start-steps"><li id="start-resume" class="start-step"><div class="start-num">1</div><div class="start-body"><h3>취업 자료 준비</h3><p>이력서, 공유 기억 또는 취업용 참고자료 원문을 등록하세요.</p><button class="button secondary" type="button" data-go="profile">기본 정보 열기</button></div></li><li id="start-role" class="start-step"><div class="start-num">2</div><div class="start-body"><h3>희망 직무 적기</h3><form id="start-role-form" class="inline-form"><label class="sr-only" for="start-role-input">희망 직무</label><input id="start-role-input" name="role" placeholder="예: 프론트엔드 개발" required><button class="button" type="submit">저장</button></form></div></li><li id="start-job" class="start-step"><div class="start-num">3</div><div class="start-body"><h3>관심 공고 등록</h3><p>원문과 기본 항목을 직접 저장해요.</p><button class="button secondary" type="button" data-open="job-dialog">공고 등록</button></div></li></ol><p class="privacy-note">자료의 경험 정리는 기존 Codex 로그인으로 실행돼요. 지원서 작성에 사용할 자료와 범위는 Codex에서 확인하세요.</p></section>
+      <section class="personal-space panel" data-space-only hidden aria-labelledby="personal-space-title"><div><h2 id="personal-space-title">나의 공간</h2><p>지원서의 바탕이 되는 경험과 목표를 보관하세요.<br>개인 기억·공유 기억과 정정 이력은 그대로 관리할 수 있어요.</p><div class="button-row"><a class="text-link" href="#memory">기억 관리</a><a class="text-link" href="#profile">기본 정보·자료</a><a class="text-link" href="#assistant">대화 보관함</a></div></div><img src="/art/home-assistant-cards.webp" alt="" aria-hidden="true" width="760" height="345"></section>
+
+    </section>
+    <section id="view-memory" class="view" hidden><a id="records-back-link" class="text-link" href="#profile?tab=keywords">← 경험 목록으로</a><div id="record-filters" class="record-filters"><label>보여줄 내용<select id="memory-assignment"><option value="unassigned">정리할 내용</option><option value="all">세부 기록 전체</option></select></label><label class="record-personal"><input id="memory-personal" type="checkbox">개인 보관도 보기</label></div><div class="page-heading"><div><h1 data-career-label="경험 메모" data-space-label="나의 기억">경험 메모</h1><p class="subtitle">본인의 경험, 확인한 근거와 목표를 보관하고 내용·범위를 정정하세요.</p></div></div>
+      <div id="career-experiences"></div>
+      <section id="memory-materials-note" class="memory-materials-note" aria-label="자료와 정리된 경험 안내"><h2>원문 근거를 확인하고 정정하세요.</h2><p id="memory-materials-explanation">Codex가 자료에서 정리한 경험은 원문 근거와 함께 보관해요. 필요한 내용은 직접 정정하고, 이전 기록은 보존해요.</p><button class="link-button" type="button" data-go="profile" data-focus="materials-panel">등록한 자료 확인</button></section>
+      <section class="recent-memories" aria-labelledby="recent-memory-title"><div class="section-heading"><h2 id="recent-memory-title" data-career-label="최근 정리한 경험·근거" data-space-label="최근 기억">최근 정리한 경험·근거</h2></div><div id="home-memory-list" class="memory-rows"></div></section>
+      <details id="memory-manual-fold" class="memory-manual-fold"><summary>직접 경험을 추가할래요</summary><form id="memory-form" class="panel form-panel"><div class="section-heading"><h2 id="memory-form-title">경험 기록하기</h2><button id="memory-cancel" type="button" class="button secondary" hidden>정정 취소</button></div><p id="memory-correction" class="correction-note" role="status" hidden></p><div class="form-grid"><label>기록 유형<select name="kind"><option value="fact">사실</option><option value="experience">경험</option><option value="goal">목표</option><option value="preference">선호</option><option value="context">맥락</option></select></label><label>사용 범위<select name="scope" aria-describedby="memory-scope-help"><option value="shared">지원서에 활용</option><option value="personal">개인 보관</option></select></label></div><p id="memory-scope-help" class="help">‘지원서에 활용’은 Codex 작성에 사용할 범위이며, 인터넷 공개를 뜻하지 않아요. 개인 보관 기록은 자동 사용하지 않아요.</p><label>경험·기록<textarea name="content" rows="4" required placeholder="어떤 일을 했는지 떠오르는 대로 적어도 괜찮아요. 사용하면서 역할과 결과를 조금씩 정리해요."></textarea></label><label>출처 <span class="muted">선택</span><input name="source" placeholder="예: 내가 직접 확인 · 경험 기록 · 참고 문서"></label><div class="form-footer"><small>정정하면 이전 기록은 보존하고 새 기록을 사용합니다.</small><button id="memory-submit" class="button" type="submit">기록 저장</button></div></form></details><div class="section-heading"><h2>정리한 기록</h2><span id="memory-count" class="pill">0개</span></div><form id="memory-search-form" class="memory-search" role="search"><label for="memory-search">경험·기록 검색<input id="memory-search" type="search" placeholder="내용, 출처, 원문으로 검색" aria-describedby="memory-search-help"></label><p id="memory-search-help" class="help">현재 불러온 기억과 정정 이력에서 검색합니다.</p><p id="memory-search-result" class="help" role="status"></p></form><div id="memories-list" class="memory-list"></div>
+    </section>
+    <section id="view-assistant" class="view" hidden><div class="page-heading"><div><h1>대화 보관함</h1><p class="subtitle">이전에 저장된 웹 대화와 답변을 읽기 전용으로 확인해요.</p></div></div><div class="panel"><p>새 대화와 AI 작업은 Codex에서 시작하세요. 과거 대화의 기억 오류는 ‘내 경험·근거’에서 직접 정정하거나 Codex에 요청하세요.</p><a class="button" href="#home">Codex 시작 안내</a></div><div id="conversations-list" class="conversation-list" aria-label="읽기 전용 대화 기록"></div></section>
+    <section id="view-jobs" class="view" hidden>
+      <div id="jobs-browse">
+      <div class="page-heading jobs-view-heading career-page-heading"><h1>공고 찾기</h1></div>
+      <nav id="jobs-view-nav" class="jobs-view-nav" aria-label="공고 보기">
+        <a id="jobs-recommended-tab" href="#jobs">맞춤 추천</a>
+        <a id="jobs-saved-tab" href="#jobs?view=saved">보관한 공고 <span id="jobs-saved-total" aria-hidden="true"></span></a>
+      </nav>
+      <div class="overview" hidden><div><span>모아 둔 공고</span><strong id="stat-jobs">—</strong></div><div><span>나의 작성함</span><strong id="stat-applications">—</strong></div><div><span>등록한 소스</span><strong id="stat-sources">—</strong></div><div class="overview-message"><span class="eyebrow">SMALL STEPS, BIG POSSIBILITIES</span><p>좋은 지원은,<br>나를 아는 것부터.</p></div></div>
+
+      <div id="career-discovery"></div>
+      <section id="jobs-saved-panel" aria-label="보관한 공고" hidden>
+      <h2 data-space-only hidden>보관한 공고 <span id="jobs-saved-space-count" class="muted">0</span></h2>
+      <div class="jobs-heading jobs-view-tools">
+        <label class="search-label"><span class="sr-only" id="job-search-label">보관한 공고에서 검색</span><input id="job-search" type="search" placeholder="보관한 공고에서 검색"></label>
+        <button type="button" data-open="job-dialog" class="button secondary">＋ 공고 추가</button>
+      </div>
+      <p id="jobs-filter-status" class="help" role="status" hidden>검색 결과 <span id="list-count">0</span>개</p>
+      <div id="jobs-list" class="jobs-grid"><div class="empty"><span class="empty-icon">◈</span><h3>공고를 불러오고 있어요</h3><p>저장된 공고를 확인하고 있어요.</p></div></div>
+      </section></div>
+      <div id="job-keyword-settings" hidden>
+        <a id="job-keywords-back" class="text-link section-return" href="#jobs">← 공고 찾기로</a>
+        <div class="page-heading"><div><h1 id="job-keywords-heading" tabindex="-1">추천 키워드 관리</h1></div></div>
+        <div id="profile-career-keywords"></div>
+      </div>
+    </section>
+    <section id="view-profile" class="view" hidden>
+      <div class="page-heading library-header"><h1>내 자료</h1><button class="button secondary" type="button" data-add-materials data-career-only>＋ 자료 추가</button></div>
+      <div class="library-navigation"><div id="library-tabs" class="library-tabs" role="tablist" aria-label="내 자료 구분">
+        <button type="button" id="tab-keywords" role="tab" aria-controls="library-keywords" data-library-tab="keywords" data-career-label="정리한 경험" data-space-label="중요한 경험">정리한 경험</button>
+        <button type="button" id="tab-files" role="tab" aria-controls="library-files" data-library-tab="files" data-career-label="원문 자료" data-space-label="가져온 자료">원문 자료</button>
+        <button type="button" id="tab-experiences" role="tab" aria-controls="library-experiences" data-library-tab="experiences" data-space-only hidden data-career-label="세부 기록" data-space-label="정리한 경험">정리한 경험</button>
+        <button type="button" id="tab-profile" role="tab" aria-controls="library-profile" data-library-tab="profile" data-career-label="기본 정보" data-space-label="기본 정보">기본 정보</button>
+      </div></div>
+      <div id="library-files" role="tabpanel" aria-labelledby="tab-files"><a id="source-return-experience" class="text-link" hidden>← 경험으로 돌아가기</a><a id="source-return-application" class="text-link" hidden>← 지원서 문항으로 돌아가기</a><section id="materials-panel" class="panel materials-panel" aria-labelledby="materials-title">
+        <div id="materials-map"></div>
+        <div id="materials-list-view" hidden>
+          <div class="materials-browser">
+            <div class="materials-sidebar">
+              <div class="section-heading"><div><h2 id="materials-title">원문 자료</h2><p>자료를 선택해 내용을 확인하세요.</p></div><button class="button" type="button" data-add-materials data-space-only hidden>＋ 자료 추가</button></div>
+              <div class="material-view-switch" role="group" aria-label="자료 보기 방식"><button id="materials-map-view" class="button secondary" type="button" aria-pressed="true">지도 보기</button><button id="materials-table-view" class="button secondary" type="button" aria-pressed="false">목록 보기</button></div>
+              <div class="library-toolbar"><label><span class="sr-only">자료 검색</span><input id="materials-search" type="search" placeholder="자료 검색"></label><label><span class="sr-only">사용 범위</span><select id="materials-filter"><option value="active">현재 자료</option><option value="shared">지원서에 활용</option><option value="personal">개인 보관</option><option value="all">이전 버전 포함</option></select></label></div>
+              <p id="materials-filter-result" class="help" role="status"></p>
+              <div id="materials-list" class="materials-list"></div>
+              <nav id="materials-pages" class="materials-pages" aria-label="원문 자료 페이지"></nav>
+              <details class="materials-summary-toggle"><summary>보관 현황·사용 범위</summary><dl id="materials-counts" class="materials-counts" aria-label="저장 자료 수"></dl><p id="materials-status" class="help" role="status">저장 자료 확인 중</p></details>
+            </div>
+            <aside id="material-preview" tabindex="-1" class="material-preview" aria-label="선택한 자료 원문"><div class="material-preview-empty"><span class="experience-folder-art" aria-hidden="true"></span><h2>어떤 자료인지 바로 확인하세요.</h2><p>왼쪽에서 자료를 선택하면 여기에 내용이 보여요.</p></div></aside>
+          </div>
+          <details class="materials-structure"><summary>자료 구조 확인</summary><p class="help">저장소의 구조 요약이에요. 자료의 내용이 사실로 확인됐다는 뜻은 아니에요.</p><pre id="materials-structure"></pre></details>
+        </div>
+      </section>
+<details class="legacy-import"><summary>이전 버전 자료실·고급 가져오기</summary>      <section id="codex-history-panel" class="panel codex-history-panel" aria-labelledby="codex-history-title">
+        <h2 id="codex-history-title">Codex에서 나눈 이야기 가져오기</h2>
+        <p>예전에 이야기한 프로젝트와 경험을 찾아 참고자료로 모아요. 먼저 프로젝트를 고르고, 내용을 확인한 뒤 필요한 것만 저장하세요.</p>
+        <button type="button" id="codex-history-projects" class="button secondary">이전 Codex 프로젝트 찾기</button>
+        <p id="codex-history-status" class="help" role="status" aria-live="polite">이 컴퓨터에 남아 있는 대화만 찾을 수 있어요. 아직 대화 본문을 읽지 않았어요.</p>
+        <div id="codex-history-body"></div>
+        <p id="codex-history-error" class="inline-error" role="alert" hidden></p>
+        <details><summary>어떤 내용을 가져오나요?</summary><p class="help">선택한 프로젝트에서 내가 쓴 메시지만 찾아요. AI 답변과 도구 출력은 제외해요. 작업 요청이나 계획이 실제 완료된 성과라는 뜻은 아니에요. 계정 로그인 정보는 읽지 않으며, 원래 대화와 프로젝트는 바꾸지 않아요. 오래된 기록이나 지원하지 않는 형식은 검색되지 않을 수 있어요.</p></details>
+      </section>
+<section id="import-panel" class="panel import-panel"><div class="section-heading"><div><h2>기존 자료 가져오기</h2><p>이력서·자소서·포트폴리오를 모아 둔 폴더나 이전 버전 자료실이 있으면 한 번에 불러와요. 원본 파일은 읽기만 하고 바꾸지 않아요. 선택한 자료는 사실이 아닌 출처가 있는 참고자료로 저장합니다.</p></div></div><form id="import-folder-form" class="import-folder"><label for="import-folder">폴더<input id="import-folder" name="folder" placeholder="예: /Users/이름/Documents/취업 또는 C:\Users\이름\Documents\취업" spellcheck="false"></label><div class="button-row"><button type="button" id="import-pick" class="button secondary">폴더 고르기</button><button type="submit" class="button">목록 확인</button></div></form><div id="import-body"></div></section></details></div>
+      <div id="library-experience-guidance"></div>
+      <div id="library-experiences" role="tabpanel" aria-labelledby="tab-experiences" hidden></div>
+      <div id="library-profile" role="tabpanel" aria-labelledby="tab-profile" hidden><div id="profile-summary"></div><form id="profile-form" class="panel form-panel"><div class="section-heading"><div><h2>나를 소개하는 정보</h2><p>지원서 작성에 사용할 기본 정보예요. 개인 보관 자료는 지원서에 자동 사용하지 않아요.</p></div></div><div class="form-grid"><label>이름<input name="name" autocomplete="name" placeholder="이름"></label><label>희망 직무<input name="role" placeholder="예: 주니어 프론트엔드 개발자"></label><label>희망 지역<input name="location" placeholder="예: 서울, 원격 근무"></label><label>선호 조건<input name="preferences" placeholder="근무 형태, 관심 산업 등"></label></div><details class="work-style" id="work-style"><summary>일하는 방식과 절대 안 되는 조건 <span class="muted">선택 · Codex 공고 분석의 참고 자료</span></summary><div class="form-grid"><label>현재 상태<input name="status" placeholder="예: 2027년 2월 졸업 예정, 운전면허 없음, 토익 850"></label><label>절대 안 되는 조건<input name="dealbreakers" placeholder="예: 지방 근무, 교대근무, 계약직"></label><label>잘 맞는 조직 분위기<input name="culture" placeholder="예: 빠르게 실험하는 팀, 수평적인 소통"></label><label>에너지가 나는 일<input name="energizing" placeholder="예: 기획하고 결과를 숫자로 확인하는 일"></label><label class="span-2">지치는 일<input name="draining" placeholder="예: 반복 입력만 하는 일, 잦은 야근"></label></div></details><label>이력서 파일 가져오기<input id="resume-file" type="file" accept=".pdf,.hwp,.hwpx,.docx,.txt,.md"><span class="help">PDF·한글(HWP·HWPX)·워드(DOCX)·TXT를 이 컴퓨터에서 읽어 아래 칸에 넣어요. 스캔한 이미지 PDF는 읽지 못하니 내용을 붙여 넣어 주세요.</span></label><label>나의 소개 · 이력서 · 경험 기록<textarea name="resume" rows="13" placeholder="이력서 내용을 붙여 넣어 주세요. 프로젝트, 맡은 역할, 성과, 사용 기술 등을 자유롭게 적을 수 있어요."></textarea></label><div class="form-footer"><small>내용을 확인한 뒤 저장하세요.</small><button class="button" type="submit">기본 정보 저장</button></div></form></div>
+      <div id="library-keywords" role="tabpanel" aria-labelledby="tab-keywords" hidden>
+        <div id="experience-toolbar" class="experience-toolbar" data-career-only>
+          <div class="experience-toolbar-search">
+            <div id="experience-map-search"></div>
+            <div id="experience-list-search" hidden></div>
+          </div>
+          <nav class="experience-switcher" aria-label="정리한 경험 보기">
+            <a id="library-map-link" href="#profile?tab=keywords&amp;view=map">연결 지도</a>
+            <a id="map-back-link" href="#profile?tab=keywords">경험 목록</a>
+          </nav>
+          <div id="experience-map-options"></div>
+        </div>
+        <div id="experience-catalog"></div>
+        <div id="experience-records-entry" class="experience-records-entry"><a class="text-link" href="#profile?tab=keywords&amp;view=records">아직 묶이지 않은 메모</a></div>
+        <section id="experience-map-slot" hidden aria-labelledby="experience-map-heading">
+          <h2 id="experience-map-heading" class="sr-only">연결 지도</h2>
+        </section>
+      </div>
+    </section>
+    <section id="view-applications" class="view" hidden><div class="page-heading career-page-heading"><h1>지원서</h1></div><div id="applications-list" class="draft-list"></div></section>
+    <section id="view-settings" class="view" hidden><div class="page-heading"><div><h1>설정</h1><p class="subtitle">Codex 연결, 백업과 보관한 항목을 관리하세요.</p></div></div><section class="panel workspace-panel"><div class="section-heading"><h2>Codex 프로젝트</h2><span id="workspace-status" class="pill">확인 중</span></div><p id="workspace-connection-help" class="help"></p><details><summary>연결 정보·프로젝트 경로</summary><label for="workspace-path">프로젝트 경로<input id="workspace-path" readonly spellcheck="false"></label><p id="workspace-note" class="help"></p><p id="workspace-platform" class="help"></p><p class="help">처음 열 때 Codex에서 프로젝트와 필요한 실행 권한을 직접 확인하세요. 웹에서 표시한 준비 상태는 Codex 로그인이나 실행 완료를 뜻하지 않습니다.</p></details><a class="button" href="#home">Codex 프로젝트 열기 안내</a></section>
+<section class="panel backup-panel"><h2>백업·이전</h2><details class="import-backup"><summary>다른 컴퓨터로 옮기기 · 백업</summary><p class="help">이력서·기억·공고·지원서를 파일 하나로 내보내고, 새 컴퓨터에서 불러와요. API 키는 포함하지 않아요. 이미 있는 내용은 덮어쓰지 않아요.</p><div class="button-row"><button type="button" id="backup-export" class="button secondary">백업 파일 내려받기</button><button id="backup-import" type="button" class="button secondary">백업 파일 불러오기</button><input id="backup-file" type="file" accept=".zip" hidden></div></details></section>
+<section class="panel version-panel"><div id="career-updates"><h2>버전 및 업데이트</h2><p class="help">설치 상태를 확인하고 서명된 업데이트 파일을 검증하세요.</p></div><p class="help">자료의 경험 정리는 기존 Codex 로그인으로 실행돼요. 지원서 작성과 모델 선택은 Codex 앱에서 진행하세요.</p></section>
+<section class="panel"><h2>스킬 사용</h2><details id="skill-only-guide" class="skill-only-guide"><summary>웹 없이 스킬만 사용하기</summary><p>소스 폴더에서 Python 3.11 이상으로 README의 <code>setup</code> 명령을 실행한 뒤 생성된 프로젝트를 Codex에서 여세요. 스킬 ZIP을 따로 받았다면 선택한 프로젝트의 <code>.agents/skills/career-room/</code>에 설치하세요. Codex에 <code>$career-room</code>과 자료 폴더 경로를 주고 준비·등록을 요청하세요. 기존 커리어룸 연결이 있으면 재사용합니다.</p><p>새로 준비한 전용 프로젝트에서 공고·지원 문항을 전달하면 작성·수정·면접까지 이어갈 수 있습니다. 웹을 열거나 별도 API 키를 입력할 필요는 없습니다.</p><p class="help">처음 준비할 때 Codex가 실행하는 소스 도구 경로입니다. 실제 프로젝트 경로와 입력 파일은 Codex가 준비합니다. 자세한 절차는 소스의 <code>docs/DEVELOPMENT.md</code>에 있습니다.</p><pre class="source-command">python3 &lt;skill-dir&gt;/scripts/career_room.py setup --project &lt;새 커리어룸 폴더&gt;</pre><p class="help">웹 화면이 필요할 때만 소스 폴더에서 아래 명령을 사용하고, 이미 사용하는 개인 보관 폴더를 지정하세요.</p><pre class="source-command">python3 server.py --product career --port 8765 --data-dir "개인보관폴더"</pre></details></section>
+<details class="panel settings-fold"><summary>채용 소스</summary><div class="section-heading"><div><p>등록한 소스의 공고 수집과 분석은 Codex에 요청하세요. 웹에는 동기화·평가 버튼이 없습니다.</p></div></div><form id="source-form" class="source-form"><label>이름<input name="name" required placeholder="예: 관심 기업 채용"></label><label>종류<select name="kind" id="source-kind"><option value="saramin">사람인 (API 키 필요)</option><option value="wanted">원티드 (API 키 필요)</option><option value="greenhouse">Greenhouse</option><option value="lever">Lever</option><option value="manual">수동 등록 (자동 수집 없음)</option></select></label><label class="source-url" id="source-query-field">검색어<input name="query" id="source-query" placeholder="비우면 기본 정보의 희망 직무를 사용해요"></label><label class="source-url" id="source-url-field" hidden>채용보드 URL<input name="url" id="source-url" type="url" placeholder="https://…"></label><button class="button" type="submit">소스 등록</button></form><div id="sources-list"></div></details>
+<details class="panel settings-fold"><summary>진행 기록·오류</summary><div class="section-heading"><button type="button" id="tasks-clear" class="button secondary small">끝난 일 지우기</button></div><div id="tasks-list"></div></details>
+<details class="panel settings-fold"><summary>숨긴 공고·지원서</summary><div class="section-heading"><div><p>숨긴 항목은 목록에서만 빠지고 지워지지 않아요. 언제든 되돌릴 수 있어요.</p></div><button type="button" id="hidden-load" class="button secondary small">목록 보기</button></div><div id="hidden-list"></div></details></section>
+    <section id="view-tutorial" class="view" hidden><div id="tutorial-root"></div><div class="onboarding-guide-download"><button id="tutorial-download" type="button" class="onboarding-text-button">전체 사용법 MD 받기</button></div></section>
+    <footer>자료는 이 컴퓨터에 보관돼요. AI 작성은 Codex에서 진행해요.</footer>
+  </main>
+  <dialog id="job-dialog"><form id="job-form"><div class="dialog-heading"><div><h2>공고 직접 등록</h2><p class="help">원문과 항목을 저장합니다. 분석과 지원서 작성은 Codex에 요청하세요.</p></div><button type="button" class="icon-button" data-close aria-label="닫기">×</button></div><div class="form-grid"><label>직무 · 공고명<input name="title" required></label><label>회사<input name="company" required></label><label>지역<input name="location"></label><label>마감일<input name="deadline" placeholder="예: 2026-10-31 또는 상시 채용"></label></div><label>원본 공고 URL<input name="url" type="url" placeholder="https://…"></label><label>공고 본문<textarea name="description" rows="10" required></textarea></label><div class="form-footer"><small>원본 공고에서 지원 자격과 마감일을 확인하세요.</small><button class="button" type="submit">공고 저장</button></div></form></dialog>
+</body>
+</html>
